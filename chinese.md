@@ -8,5 +8,5 @@
 
 ## 有趣的專案
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=percyhuang195&repo=percyhuang195%2Fsummit-2026-chair-game&theme=dark_github_repocard)](https://github.com/anuraghazra/github-readme-stats)
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=percyhuang195&repo=percyhuang195%2FmusicalNoteImageGenerator&theme=dark_github_repocard)](https://github.com/anuraghazra/github-readme-stats)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=percyhuang195&repo=percyhuang195%2Fsummit-2026-chair-game&theme=dark_github_repocard)](https://github.com/percyhuang195/summit-2026-chair-game)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=percyhuang195&repo=percyhuang195%2FmusicalNoteImageGenerator&theme=dark_github_repocard)](https://github.com/percyhuang195/musicalNoteImageGenerator)
