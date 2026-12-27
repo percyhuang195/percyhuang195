@@ -8,7 +8,7 @@ A student. Building some funny projects.
 
 ## Top Repository
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=percyhuang195&repo=percyhuang195%2Fsummit-2026-chair-game&theme=dark_github_repocard)](https://github.com/anuraghazra/github-readme-stats)
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=percyhuang195&repo=percyhuang195%2FmusicalNoteImageGenerator&theme=dark_github_repocard)](https://github.com/anuraghazra/github-readme-stats)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=percyhuang195&repo=percyhuang195%2Fsummit-2026-chair-game&theme=dark_github_repocard)](https://github.com/percyhuang195/summit-2026-chair-game)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=percyhuang195&repo=percyhuang195%2FmusicalNoteImageGenerator&theme=dark_github_repocard)](https://github.com/percyhuang195/musicalNoteImageGenerator)
 
 [中文版個人簡介](https://github.com/percyhuang195/percyhuang195/blob/main/chinese.md)
